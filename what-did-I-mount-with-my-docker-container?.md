@@ -1,6 +1,6 @@
 So you can do `docker ps` to see what containers are running, but how can you see what was mounted with a specific container, for example seeing the mappings to the configuration and data files on thredds?
 
-Assuming we have a docker container named `tds-dev` running, we can do these two commands:
+Assuming we have a docker container named `tds-dev` running, we can see all the gory details by simply typing `docker inspect tds-dev`, but it's a lot cleaner to select/format the output of `docker inspect` with these two commands:
 
 * Look at the `Binds`:
 ```
